@@ -2,26 +2,34 @@
 
 Repositorio de apoyo para la tesis final de Maria Diaz.
 
-## Descripcion
+## Descripción
 
-Este repositorio contiene los recursos, scripts y documentacion generados durante el desarrollo de la tesis.
+Este repositorio contiene los recursos, scripts y documentación generados durante el desarrollo de la tesis.
 
 ## Estructura
 
-- `datos/` — conjuntos de datos utilizados en el analisis
-- `scripts/` — codigo fuente y notebooks
-- `docs/` — documentacion y reportes
+- `datos/` — conjuntos de datos utilizados en el análisis
+- `scripts/` — código fuente y notebooks
+- `docs/` — documentación y reportes
 
 ## Requisitos
 
 - Python 3.10+
 - Ver `requirements.txt` para las dependencias
 
+## Instalación
+
+```bash
+git clone https://github.com/mariadiazm/tesis-final.git
+cd tesis-final
+pip install -r requirements.txt
+```
+
 ## Uso
 
 1. Clona el repositorio
-2. Instala las dependencias
-3. Ejecuta los scripts en orden
+2. Instala las dependencias con el comando de arriba
+3. Ejecuta los scripts en orden desde la carpeta `scripts/`
 
 ## Autora
 
